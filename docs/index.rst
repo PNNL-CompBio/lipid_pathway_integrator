@@ -54,6 +54,10 @@ setting up for local development
    # initialize the development environment (uv)
    uv sync
 
+Custom Pathway YAML Specification
+---------------------------------
+See the :doc:`custom pathway YAML specification guide<yaml_spec>`. 
+
 
 .. toctree::
    :maxdepth: 6
