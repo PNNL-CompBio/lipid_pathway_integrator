@@ -167,6 +167,7 @@ _cache/
 
 *.pdf
 *.xlsx
+!demos/drosophila_cl/_omics_data/MOSC_ATP_PNNL_summary_final.xlsx
 
 
 docs/api/generated/
