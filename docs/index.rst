@@ -59,6 +59,11 @@ Custom Pathway YAML Specification
 See the :doc:`custom pathway YAML specification guide<yaml_spec>`. 
 
 
+Backend Database Schema
+-----------------------
+See the :doc:`backend database schema<backend_db>`.
+
+
 .. toctree::
    :maxdepth: 6
    :caption: Contents:
