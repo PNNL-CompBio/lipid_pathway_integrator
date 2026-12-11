@@ -1,0 +1,319 @@
+entities:
+  1:  
+    - 
+      name: Cds
+      tags:
+        is_protein: true
+        display: true
+    - 
+      name: R-DME-1498755.1
+      tags: 
+        source: Reactome
+    -
+      name: P56079
+      tags: 
+        source: UniProt
+    - 
+      name: FBgn0010350
+      tags:
+        source: FlyBase
+  2:  
+    - 
+      name: Cls
+      tags:
+        is_protein: true
+        display: true
+    - 
+      name: R-DME-1498760.1
+      tags: 
+        source: Reactome
+    -
+      name: Q8MZC4
+      tags: 
+        source: UniProt
+    - 
+      name: FBgn0039360
+      tags:
+        source: FlyBase
+  3:  
+    - 
+      name: Taz
+      tags:
+        is_protein: true
+        display: true
+    - 
+      name: R-DME-1299435.1
+      tags: 
+        source: Reactome
+    -
+      name: Q9V6G5
+      tags: 
+        source: UniProt
+    - 
+      name: FBgn0026619
+      tags:
+        source: FlyBase
+  4:
+    - 
+      name: PA
+      tags:
+        display: true
+    - 
+      name: LMGP10010000
+      tags: 
+        classification:
+          category: Glycerophospholipids [GP]
+          class: Glycerophosphates [GP10]
+          subclass: Diacylglycerophosphates [GP1001]
+        is_lipid_group: true
+        source: LIPID MAPS
+  5:
+    - 
+      name: CDP-DG
+      tags:
+        display: true
+    - 
+      name: LMGP13010000
+      tags: 
+        classification:
+          category: Glycerophospholipids [GP]
+          class: CDP-Glycerols [GP13]
+          subclass: CDP-diacylglycerols [GP1301]
+        is_lipid_group: true
+        source: LIPID MAPS
+  6:
+    - 
+      name: PG
+      tags:
+        display: true
+    - 
+      name: LMGP04010000
+      tags: 
+        classification:
+          category: Glycerophospholipids [GP]
+          class: Glycerophosphoglycerols [GP04]
+          subclass: Diacylglycerophosphoglycerols [GP0401]
+        is_lipid_group: true
+        source: LIPID MAPS
+  7:
+    - 
+      name: CL
+      tags:
+        display: true
+    - 
+      name: LMGP12010000
+      tags: 
+        classification:
+          category: Glycerophospholipids [GP]
+          class: Glycerophosphoglycerophosphoglycerols [GP12]
+          subclass: Diacylglycerophosphoglycerophosphodiradylglycerols [GP1201]
+        is_lipid_group: true
+        source: LIPID MAPS
+  8:
+    - 
+      name: MLCL
+      tags:
+        display: true
+    - 
+      name: LMGP12020000
+      tags: 
+        classification:
+          category: Glycerophospholipids [GP]
+          class: Glycerophosphoglycerophosphoglycerols [GP12]
+          subclass: Diacylglycerophosphoglycerophosphomonoradylglycerols [GP1202]
+        is_lipid_group: true
+        source: LIPID MAPS
+  9:
+    - 
+      name: LPC
+      tags:
+        display: true
+    - 
+      name: LMGP01050000
+      tags: 
+        classification:
+          category: Glycerophospholipids [GP]
+          class: Glycerophosphocholines [GP01]
+          subclass: Monoacylglycerophosphocholines [GP0105]
+        is_lipid_group: true
+        source: LIPID MAPS
+  10:
+    - 
+      name: PC
+      tags:
+        display: true
+    - 
+      name: LMGP01010000
+      tags: 
+        classification:
+          category: Glycerophospholipids [GP]
+          class: Glycerophosphocholines [GP01]
+          subclass: Diacylglycerophosphocholines [GP0101]
+        is_lipid_group: true
+        source: LIPID MAPS
+  11:
+    - 
+      name: LPE
+      tags:
+        display: true
+    - 
+      name: LMGP02050000
+      tags: 
+        classification:
+          category: Glycerophospholipids [GP]
+          class: Glycerophosphoethanolamines [GP02]
+          subclass: Monoacylglycerophosphoethanolamines [GP0205]
+        is_lipid_group: true
+        source: LIPID MAPS
+  12:
+    - 
+      name: PE
+      tags:
+        display: true
+    - 
+      name: LMGP02010000
+      tags: 
+        classification:
+          category: Glycerophospholipids [GP]
+          class: Glycerophosphoethanolamines [GP02]
+          subclass: Diacylglycerophosphoethanolamines [GP0201]
+        is_lipid_group: true
+        source: LIPID MAPS
+nodes:
+  1:
+    entity: 4
+    x: 1
+    y: 13
+  2:
+    entity: 1
+    x: 1
+    y: 10
+  3:
+    entity: 5
+    x: 1
+    y: 7
+  4:
+    entity: 6
+    x: 1
+    y: 3
+  5:
+    entity: 2
+    x: 4
+    y: 5
+  6:
+    entity: 7
+    x: 7
+    y: 5
+  7:
+    entity: 9
+    x: 7
+    y: 9
+  8:
+    entity: 11
+    x: 7
+    y: 1
+  9:
+    entity: 3
+    x: 10
+    y: 7
+  10:
+    entity: 3
+    x: 10
+    y: 3
+  11:
+    entity: 10
+    x: 13
+    y: 9
+  12:
+    entity: 8
+    x: 13
+    y: 5
+  13:
+    entity: 12
+    x: 13
+    y: 1
+edges:
+  - 
+    source_node: 1
+    target_node: 2
+    type: REACTION
+  - 
+    source_node: 2
+    target_node: 3
+    type: REACTION
+  - 
+    source_node: 3
+    target_node: 5
+    type: REACTION
+  - 
+    source_node: 4
+    target_node: 5
+    type: REACTION
+  - 
+    source_node: 5
+    target_node: 6
+    type: REACTION
+  - 
+    source_node: 6
+    target_node: 9
+    type: REACTION
+  - 
+    source_node: 9
+    target_node: 6
+    type: REACTION
+  - 
+    source_node: 7
+    target_node: 9
+    type: REACTION
+  - 
+    source_node: 9
+    target_node: 7
+    type: REACTION
+  - 
+    source_node: 6
+    target_node: 10
+    type: REACTION
+  - 
+    source_node: 10
+    target_node: 6
+    type: REACTION
+  - 
+    source_node: 8
+    target_node: 10
+    type: REACTION
+  - 
+    source_node: 10
+    target_node: 8
+    type: REACTION
+  - 
+    source_node: 9
+    target_node: 11
+    type: REACTION
+  - 
+    source_node: 11
+    target_node: 9
+    type: REACTION
+  - 
+    source_node: 9
+    target_node: 12
+    type: REACTION
+  - 
+    source_node: 12
+    target_node: 9
+    type: REACTION
+  - 
+    source_node: 10
+    target_node: 12
+    type: REACTION
+  - 
+    source_node: 12
+    target_node: 10
+    type: REACTION
+  - 
+    source_node: 10
+    target_node: 13
+    type: REACTION
+  - 
+    source_node: 13
+    target_node: 10
+    type: REACTION

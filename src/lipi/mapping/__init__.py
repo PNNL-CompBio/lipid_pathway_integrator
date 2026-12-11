@@ -132,9 +132,12 @@ def map_omics_data_to_pathway(
     stats
         iterable of statistics for the omics features
 
-    Note
-    ----
-    Automatically adds the "omics_type" tag to all of the input `Statistic`s
+    Notes
+    -----
+    - Automatically adds the "omics_type" tag to all of the input `Statistic` instances
+    - Debug-level messages are produced with details for all -omics data features that \
+        are matched to a node. Advise turning on debug-level logging to troubleshoot \
+        suspected issues with feature mapping.
     """
     match omics_type:
         case "transcriptomics" | "proteomics" | "metabolomics" :
